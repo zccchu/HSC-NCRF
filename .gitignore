@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.egg-info/
+build/
+dist/
+checkpoints/
+datasets/
+runs/
+*.pth
+*.pt
+.env
+tools/us3d_rgb_export/
